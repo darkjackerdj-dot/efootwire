@@ -4,63 +4,77 @@
     "url": "https://www.konami.com/efootball/en/",
     "source": "KONAMI eFootball",
     "tier": "official",
-    "date": "01/12/2026"
+    "date": "03/12/2026"
   },
   {
     "title": "Let's Play eFootball™",
     "url": "https://www.konami.com/efootball/en/page/overview",
     "source": "KONAMI eFootball",
     "tier": "official",
-    "date": "01/12/2026"
+    "date": "03/12/2026"
   },
   {
     "title": "Version Info",
-    "url": "https://www.konami.com/efootball/en/page/v6/versioninfo_v6-10",
+    "url": "https://www.konami.com/efootball/en/page/v6/versioninfo_v6-20",
     "source": "KONAMI eFootball",
     "tier": "official",
-    "date": "01/12/2026"
+    "date": "03/12/2026"
   },
   {
     "title": "Online PvP Setup for eFootball™",
     "url": "https://www.konami.com/efootball/en/page/online_match",
     "source": "KONAMI eFootball",
     "tier": "official",
-    "date": "01/12/2026"
+    "date": "03/12/2026"
   },
   {
-    "title": "CAMPAIGN",
-    "url": "https://www.konami.com/efootball/en/topic/promotion/campaign/947/",
+    "title": "Version Info",
+    "url": "https://www.konami.com/efootball/en/page/v6/versioninfo_v6-10",
     "source": "KONAMI eFootball",
     "tier": "official",
-    "date": "01/12/2026"
+    "date": "03/12/2026"
   },
   {
-    "title": "[Update] Regarding Unavailable Players and Managers KONAMI - 1 December 2026",
-    "url": "https://www.konami.com/efootball/en/topic/news/6168",
-    "source": "PES Master",
+    "title": "03/12/2026 Issue Known Issues",
+    "url": "https://www.konami.com/efootball/en/topic/news/6190",
+    "source": "KONAMI eFootball",
+    "tier": "official",
+    "date": "03/12/2026"
+  },
+  {
+    "title": "03/12/2026 Announcements Claim Ranking Rewards for eFootball™ League",
+    "url": "https://www.konami.com/efootball/en/topic/news/6186",
+    "source": "KONAMI eFootball",
+    "tier": "official",
+    "date": "03/12/2026"
+  },
+  {
+    "title": "03/12/2026 Update New Update (v6.2.0) Available",
+    "url": "https://www.konami.com/efootball/en/topic/news/6189",
+    "source": "KONAMI eFootball",
+    "tier": "official",
+    "date": "03/12/2026"
+  },
+  {
+    "title": "03/12/2026 Update New Update (v6.2.0) Available",
+    "url": "https://www.konami.com/efootball/en/topic/news/6187",
+    "source": "KONAMI eFootball",
+    "tier": "official",
+    "date": "03/12/2026"
+  },
+  {
+    "title": "Analysis Full Rankings Included | Updated Top 3 Centre-Backs (Dec. 2) Dec 3, 2026 · Amadeusz",
+    "url": "https://efootballhub.net/articles/261203_3-full-rankings-included-updated-top-3-centre-backs-dec-2",
+    "source": "eFootballHub",
     "tier": "established",
-    "date": "1 December 2026"
+    "date": "2026-12-03"
   },
   {
-    "title": "01/12/2026 Important [Update] Regarding Unavailable Players and Managers",
-    "url": "https://www.konami.com/efootball/en/topic/news/6167",
-    "source": "KONAMI eFootball",
-    "tier": "official",
-    "date": "01/12/2026"
-  },
-  {
-    "title": "01/12/2026 Announcements Regarding a Change to the Minimum Requirements",
-    "url": "https://www.konami.com/efootball/en/topic/news/6166",
-    "source": "KONAMI eFootball",
-    "tier": "official",
-    "date": "01/12/2026"
-  },
-  {
-    "title": "Information Regarding the eFootball™ v6.2.0 Update KONAMI - 1 December 2026",
-    "url": "https://www.konami.com/efootball/en/topic/news/6165",
-    "source": "PES Master",
+    "title": "1 News v6.2 Update: Everything You Need to Know",
+    "url": "https://efootballhub.net/articles/261202_101-v6-2-update-everything-you-need-to-know",
+    "source": "eFootballHub",
     "tier": "established",
-    "date": "1 December 2026"
+    "date": "2026-12-03"
   },
   {
     "title": "eFootball - Overview",
@@ -77,8 +91,22 @@
     "date": "2026-11-27"
   },
   {
-    "title": "【Global】eFootball™ CONNECT Version 6.2.0 eFootball YouTube - 1 December 2026",
+    "title": "【Global】eFootball™ CONNECT Version 6.2.0 eFootball YouTube - 2 December 2026",
     "url": "https://www.youtube.com/watch?v=skMwUkDQ1-E",
+    "source": "PES Master",
+    "tier": "established",
+    "date": "2 December 2026"
+  },
+  {
+    "title": "[Update] Regarding Unavailable Players and Managers KONAMI - 1 December 2026",
+    "url": "https://www.konami.com/efootball/en/topic/news/6168",
+    "source": "PES Master",
+    "tier": "established",
+    "date": "1 December 2026"
+  },
+  {
+    "title": "Information Regarding the eFootball™ v6.2.0 Update KONAMI - 1 December 2026",
+    "url": "https://www.konami.com/efootball/en/topic/news/6165",
     "source": "PES Master",
     "tier": "established",
     "date": "1 December 2026"
